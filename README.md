@@ -1,4 +1,4 @@
-# 🚁 AI-Driven UAV Wireless Network Analyzer
+# AI-Driven UAV Wireless Network Analyzer
 ### Autonomous Dead Zone Detection, Rogue Access Point Identification and Intelligent UAV Navigation using Computer Vision & Artificial Intelligence
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The **AI-Driven UAV Wireless Network Analyzer** is an intelligent autonomous aerial surveillance and wireless communication analysis platform that combines **Artificial Intelligence**, **Computer Vision**, **Graph Theory**, **Cyber Security**, and **Wireless Networking** to perform real-time inspection of communication infrastructure.
 
@@ -22,7 +22,7 @@ The project demonstrates how AI-powered UAVs can be used for intelligent wireles
 
 ---
 
-# 🎯 Objectives
+# Objectives
 
 The major objectives of this project are:
 
@@ -40,7 +40,7 @@ The major objectives of this project are:
 
 ---
 
-# ✨ Key Features
+# Key Features
 
 ## 🛰 Computer Vision
 
@@ -58,7 +58,7 @@ The major objectives of this project are:
 
 ---
 
-## 🚁 Autonomous UAV Navigation
+## Autonomous UAV Navigation
 
 ✔ A* Search Algorithm
 
@@ -74,7 +74,7 @@ The major objectives of this project are:
 
 ---
 
-## 📡 Wireless Network Analysis
+## Wireless Network Analysis
 
 ✔ RSS calculation
 
@@ -88,7 +88,7 @@ The major objectives of this project are:
 
 ---
 
-## 📍 Dead Zone Detection
+##  Dead Zone Detection
 
 ✔ Automatic dead zone identification
 
@@ -100,7 +100,7 @@ The major objectives of this project are:
 
 ---
 
-## 🔒 Rogue Access Point Detection
+##  Rogue Access Point Detection
 
 ✔ Legitimate AP database
 
@@ -114,7 +114,7 @@ The major objectives of this project are:
 
 ---
 
-## 🗺 Visualization
+## Visualization
 
 ✔ Satellite map rendering
 
@@ -130,7 +130,7 @@ The major objectives of this project are:
 
 ---
 
-# 🏗 System Architecture
+# System Architecture
                     Google Maps Image
                             │
                             ▼
@@ -169,7 +169,7 @@ The major objectives of this project are:
               Interactive Dashboard
 ---
 
-# 🔬 Technologies Used
+# Technologies Used
 
 | Category | Technologies |
 |-----------|--------------|
@@ -185,7 +185,7 @@ The major objectives of this project are:
 
 ---
 
-# 🧠 Artificial Intelligence Components
+# Artificial Intelligence Components
 
 The project integrates several AI-inspired modules.
 
@@ -208,7 +208,7 @@ Future versions may incorporate
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 AI-Driven-UAV-Wireless-Network-Analyzer
 │
 ├── images/
